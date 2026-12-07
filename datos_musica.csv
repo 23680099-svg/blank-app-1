@@ -1,0 +1,91 @@
+cancion_id,titulo,artista,genero,idioma,suscriptores_miles,reproducciones_miles,duracion_seg,tasa_retencion
+MUS-001,Track_01_Reg,Camila Luz,Regional,Ingles,118.93,679.34,173.0,79.74
+MUS-002,Track_02_Reg,Dante Flow,Regional,Espanol,43.14,213.99,185.0,57.96
+MUS-003,Track_03_Urb,Luna Nova,Urbano,Espanol,10.7,260.79,196.0,70.94
+MUS-004,Track_04_Urb,Rastro Sur,Urbano,Espanol,44.33,437.75,165.0,65.28
+MUS-005,Track_05_Pop,Norte Vivo,Pop,Ingles,18.23,4850.0,231.0,76.87
+MUS-006,Track_06_Urb,Kairo Beat,Urbano,Ingles,70.18,640.76,161.0,68.48
+MUS-007,Track_07_Urb,Valeria Sol,Urbano,Espanol,13.02,252.56,210.0,52.0
+MUS-008,Track_08_Reg,Norte Vivo,Regional,Espanol,61.15,325.5,154.0,
+MUS-009,Track_09_Roc,Norte Vivo,Rock,Espanol,21.49,261.26,176.0,72.3
+MUS-010,Track_10_Pop,Luna Nova,Pop,Espanol,103.19,703.98,235.0,74.21
+MUS-011,Track_11_Pop,Eco Gris,Pop,Espanol,34.05,150.91,254.0,62.71
+MUS-012,Track_12_Urb,Valeria Sol,Urbano,Ingles,78.98,437.53,217.0,75.54
+MUS-013,Track_13_Roc,Vortex DJ,Rock,Ingles,52.56,386.98,158.0,67.83
+MUS-014,Track_14_Ele,Zafiro,Electronica,Ingles,164.15,571.43,186.0,64.22
+MUS-015,Track_15_Roc,Banda Horizonte,Rock,Espanol,36.37,349.65,,58.23
+MUS-016,Track_16_Roc,Marea Baja,Rock,Espanol,51.52,310.04,193.0,72.63
+MUS-017,Track_17_Ele,Camila Luz,Electronica,Espanol,173.35,868.45,120.0,60.64
+MUS-018,Track_18_Pop,Norte Vivo,Pop,Espanol,40.47,120.13,215.0,58.09
+MUS-019,Track_19_Reg,Sintesis MX,Regional,Espanol,15.81,611.7,207.0,63.7
+MUS-020,Track_20_Pop,Luna Nova,Pop,Espanol,195.42,5320.0,120.0,76.26
+MUS-021,Track_21_Urb,Banda Horizonte,Urbano,Ingles,46.6,614.39,177.0,72.89
+MUS-022,Track_22_Urb,Camila Luz,Urbano,Ingles,122.42,489.94,205.0,70.25
+MUS-023,Track_23_Urb,Norte Vivo,Urbano,Ingles,26.05,386.19,168.0,64.79
+MUS-024,Track_24_Urb,Los del Valle,Urbano,Espanol,95.73,690.22,176.0,
+MUS-025,Track_25_Urb,Banda Horizonte,Urbano,Ingles,182.37,1199.9,251.0,70.05
+MUS-026,Track_26_Reg,Norte Vivo,Regional,Espanol,141.23,591.41,184.0,65.75
+MUS-027,Track_27_Roc,Rastro Sur,Rock,Ingles,100.59,614.69,181.0,67.98
+MUS-028,Track_28_Pop,Rastro Sur,Pop,Ingles,20.82,201.03,171.0,77.44
+MUS-029,Track_29_Urb,Zafiro,Urbano,Espanol,115.69,413.12,179.0,53.02
+MUS-030,Track_30_Roc,Banda Horizonte,Rock,Ingles,,827.61,226.0,76.71
+MUS-031,Track_31_Urb,Marea Baja,Urbano,Espanol,62.94,558.17,214.0,67.92
+MUS-032,Track_32_Roc,Norte Vivo,Rock,Espanol,126.16,443.46,204.0,68.53
+MUS-033,Track_33_Urb,Luna Nova,Urbano,Ingles,82.64,449.38,225.0,66.19
+MUS-034,Track_34_Roc,Zafiro,Rock,Ingles,118.87,413.75,176.0,63.16
+MUS-035,Track_35_Ele,Los del Valle,Electronica,Ingles,141.99,941.73,226.0,65.06
+MUS-036,Track_36_Pop,Valeria Sol,Pop,Ingles,31.31,131.88,170.0,55.37
+MUS-037,Track_37_Roc,Valeria Sol,Rock,Espanol,23.73,316.44,222.0,53.22
+MUS-038,Track_38_Ele,Sintesis MX,Electronica,Ingles,54.94,694.62,151.0,62.53
+MUS-039,Track_39_Urb,Sintesis MX,Urbano,Espanol,17.44,308.09,,68.11
+MUS-040,Track_40_Pop,Valeria Sol,Pop,Ingles,18.72,414.68,186.0,68.9
+MUS-041,Track_41_Ele,Valeria Sol,Electronica,Ingles,86.26,540.42,277.0,56.51
+MUS-042,Track_42_Roc,Norte Vivo,Rock,Ingles,1850.0,353.3,175.0,41.11
+MUS-043,Track_43_Pop,Vortex DJ,Pop,Espanol,37.38,382.06,193.0,83.1
+MUS-044,Track_44_Reg,Eco Gris,Regional,Espanol,25.9,466.81,277.0,74.56
+MUS-045,Track_45_Reg,Kairo Beat,Regional,Espanol,55.81,365.02,204.0,85.53
+MUS-046,Track_46_Urb,Marea Baja,Urbano,Espanol,48.67,493.08,205.0,65.6
+MUS-047,Track_47_Urb,Dante Flow,Urbano,Ingles,107.9,764.19,225.0,74.65
+MUS-048,Track_48_Urb,Zafiro,Urbano,Espanol,111.62,577.91,219.0,64.82
+MUS-049,Track_49_Ele,Zafiro,Electronica,Espanol,44.31,243.26,208.0,49.43
+MUS-050,Track_50_Reg,Zafiro,Regional,Espanol,42.86,300.6,217.0,73.77
+MUS-051,Track_51_Urb,Rastro Sur,Urbano,Ingles,116.7,829.15,129.0,63.09
+MUS-052,Track_52_Urb,Kairo Beat,Urbano,Ingles,21.81,400.96,182.0,49.96
+MUS-053,Track_53_Ele,Luna Nova,Electronica,Ingles,196.65,744.93,183.0,
+MUS-054,Track_54_Urb,Eco Gris,Urbano,Espanol,111.21,556.1,216.0,60.43
+MUS-055,Track_55_Ele,Vortex DJ,Electronica,Ingles,193.6,1015.92,193.0,88.65
+MUS-056,Track_56_Ele,Marea Baja,Electronica,Ingles,17.39,476.07,194.0,84.36
+MUS-057,Track_57_Pop,Sintesis MX,Pop,Espanol,71.35,630.47,196.0,64.95
+MUS-058,Track_58_Pop,Camila Luz,Pop,Espanol,46.84,205.98,155.0,66.67
+MUS-059,Track_59_Roc,Eco Gris,Rock,Ingles,22.55,605.99,199.0,76.3
+MUS-060,Track_60_Reg,Sintesis MX,Regional,Espanol,53.16,397.24,181.0,63.95
+MUS-061,Track_61_Pop,Eco Gris,Pop,Espanol,125.23,503.41,186.0,77.03
+MUS-062,Track_62_Urb,Luna Nova,Urbano,Espanol,78.89,374.59,208.0,64.14
+MUS-063,Track_63_Ele,Eco Gris,Electronica,Ingles,49.24,220.72,253.0,52.88
+MUS-064,Track_64_Ele,Dante Flow,Electronica,Ingles,43.23,293.83,465.0,61.3
+MUS-065,Track_65_Urb,Norte Vivo,Urbano,Espanol,37.74,609.45,216.0,65.73
+MUS-066,Track_66_Reg,Norte Vivo,Regional,Espanol,41.07,73.01,262.0,59.36
+MUS-067,Track_67_Ele,Marea Baja,Electronica,Espanol,63.1,258.81,215.0,60.75
+MUS-068,Track_68_Reg,Camila Luz,Regional,Ingles,49.53,652.51,216.0,65.26
+MUS-069,Track_69_Roc,Banda Horizonte,Rock,Ingles,59.48,440.37,168.0,71.16
+MUS-070,Track_70_Ele,Marea Baja,Electronica,Ingles,107.24,544.27,204.0,69.69
+MUS-071,Track_71_Urb,Los del Valle,Urbano,Ingles,94.69,604.04,239.0,77.26
+MUS-072,Track_72_Reg,Vortex DJ,Regional,Espanol,190.11,902.49,244.0,59.52
+MUS-073,Track_73_Ele,Los del Valle,Electronica,Ingles,184.37,485.8,164.0,43.77
+MUS-074,Track_74_Ele,Valeria Sol,Electronica,Ingles,159.6,486.5,212.0,62.81
+MUS-075,Track_75_Urb,Sintesis MX,Urbano,Ingles,82.44,304.26,195.0,73.16
+MUS-076,Track_76_Ele,Zafiro,Electronica,Ingles,110.48,230.09,221.0,48.23
+MUS-077,Track_77_Urb,Camila Luz,Urbano,Ingles,109.74,400.77,187.0,53.19
+MUS-078,Track_78_Ele,Zafiro,Electronica,Ingles,88.25,451.13,225.0,68.06
+MUS-079,Track_79_Reg,Valeria Sol,Regional,Espanol,22.75,12.0,206.0,61.8
+MUS-080,Track_80_Urb,Eco Gris,Urbano,Espanol,290.96,1215.31,163.0,61.73
+MUS-081,Track_81_Reg,Rastro Sur,Regional,Espanol,105.7,537.05,186.0,72.71
+MUS-082,Track_82_Reg,Sintesis MX,Regional,Espanol,77.02,575.06,196.0,82.37
+MUS-083,Track_83_Pop,Kairo Beat,Pop,Espanol,68.13,516.51,171.0,75.14
+MUS-084,Track_84_Reg,Vortex DJ,Regional,Espanol,83.12,290.51,213.0,58.38
+MUS-085,Track_85_Roc,Marea Baja,Rock,Espanol,236.36,1268.8,204.0,74.14
+MUS-086,Track_86_Pop,Los del Valle,Pop,Espanol,318.42,1538.47,136.0,80.0
+MUS-087,Track_87_Reg,Los del Valle,Regional,Espanol,66.13,327.97,221.0,45.16
+MUS-088,Track_88_Pop,Valeria Sol,Pop,Espanol,40.94,217.12,184.0,58.4
+MUS-089,Track_89_Pop,Banda Horizonte,Pop,Ingles,94.98,645.38,204.0,74.44
+MUS-090,Track_90_Roc,Los del Valle,Rock,Ingles,385.92,1487.93,236.0,82.63
