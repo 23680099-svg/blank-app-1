@@ -154,6 +154,7 @@ with tabs[1]:
 
 with tabs[2]:
     st.header("3. Preparación y Limpieza de Datos (Antes vs. Después)")
+    var_u3 = st.selectbox("Comparar distribución Antes vs. Después en:", num_cols, index=1, key="u3_var_top")
     st.markdown(r"""
     Se aplicaron **tres técnicas** justificadas sobre el dataset:
 1. **Imputación por mediana:** Conserva el tamaño muestral ($n$) sin distorsionar el centro ante distribuciones asimétricas.
