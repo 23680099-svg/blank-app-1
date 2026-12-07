@@ -1,7 +1,4 @@
-
-
-python3 - << 'EOF'
-code = '''import streamlit as st
+import streamlit as st
 import pandas as pd
 import numpy as np
 from scipy import stats
@@ -109,9 +106,9 @@ with tabs[0]:
     with col_b:
         st.subheader("Protocolo Ético, Privacidad y Justificación")
         st.info(r"""
-        - **Privacidad y anonimización:** El dataset contiene únicamente métricas agregadas a nivel de canción/artista; no incluye datos personales, ubicaciones ni historiales individuales de oyentes.
-        - **Transparencia y origen:** Datos propios generados con fines académicos replicando distribuciones realistas de plataformas de streaming, incorporando valores faltantes y atípicos controlados para auditar el proceso de limpieza.
-        - **Mitigación de sesgos:** Se reconoce que algoritmos previos de recomendación pueden amplificar artistas con mayor base de suscriptores (sesgo de popularidad), por lo que se incluye la *tasa de retención* para evaluar calidad de escucha independientemente del tamaño del artista.
+- **Privacidad y anonimización:** El dataset contiene únicamente métricas agregadas a nivel de canción/artista; no incluye datos personales, ubicaciones ni historiales individuales de oyentes.
+- **Transparencia y origen:** Datos propios generados con fines académicos replicando distribuciones realistas de plataformas de streaming, incorporando valores faltantes y atípicos controlados para auditar el proceso de limpieza.
+- **Mitigación de sesgos:** Se reconoce que algoritmos previos de recomendación pueden amplificar artistas con mayor base de suscriptores (sesgo de popularidad), por lo que se incluye la *tasa de retención* para evaluar calidad de escucha independientemente del tamaño del artista.
         """)
 
     st.subheader("Vista previa de los datos crudos")
@@ -144,9 +141,9 @@ with tabs[1]:
         st.plotly_chart(fig_box, use_container_width=True)
 
     st.markdown(
-        f"**Regla de Tukey para `{var_u2}`:**\\n"
-        f"- $Q_1 = {q1_u2:.2f}$, $Q_3 = {q3_u2:.2f}$, $\\\\text{{IQR}} = {iqr_u2:.2f}$\\n"
-        f"- Límites esperados: $[{li_u2:.2f},\\\\; {ls_u2:.2f}]$ → **Anomalías detectadas:** `{len(outliers_u2)}` registros."
+        f"**Regla de Tukey para `{var_u2}`:**\n"
+        f"- $Q_1 = {q1_u2:.2f}$, $Q_3 = {q3_u2:.2f}$, $\\text{{IQR}} = {iqr_u2:.2f}$\n"
+        f"- Límites esperados: $[{li_u2:.2f},\\; {ls_u2:.2f}]$ → **Anomalías detectadas:** `{len(outliers_u2)}` registros."
     )
     if not outliers_u2.empty:
         st.dataframe(outliers_u2[["cancion_id", "titulo", "artista", "genero", "idioma", var_u2]], use_container_width=True, hide_index=True)
@@ -159,9 +156,9 @@ with tabs[2]:
     st.header("3. Preparación y Limpieza de Datos (Antes vs. Después)")
     st.markdown(r"""
     Se aplicaron **tres técnicas** justificadas sobre el dataset:
-    1. **Imputación por mediana:** Conserva el tamaño muestral ($n$) sin distorsionar el centro ante distribuciones asimétricas.
-    2. **Capping (Winsorización por límites de Tukey):** Acota valores extremos al intervalo $[Q_1 - 1.5\cdot\text{IQR},\; Q_3 + 1.5\cdot\text{IQR}]$ evitando que éxitos virales atípicos sesguen la regresión y K-means.
-    3. **Estandarización Z-score ($z = \frac{x - \mu}{\sigma}$):** Iguala la escala de variables con unidades distintas (miles de reproducciones vs. porcentaje de retención) para el cálculo de distancias euclidianas en K-means.
+1. **Imputación por mediana:** Conserva el tamaño muestral ($n$) sin distorsionar el centro ante distribuciones asimétricas.
+2. **Capping (Winsorización por límites de Tukey):** Acota valores extremos al intervalo $[Q_1 - 1.5\cdot	ext{IQR},\; Q_3 + 1.5\cdot	ext{IQR}]$ evitando que éxitos virales atípicos sesguen la regresión y K-means.
+3. **Estandarización Z-score ($z = rac{x - \mu}{\sigma}$):** Iguala la escala de variables con unidades distintas (miles de reproducciones vs. porcentaje de retención) para el cálculo de distancias euclidianas en K-means.
     """)
 
     comp_rows = []
@@ -209,10 +206,10 @@ with tabs[3]:
             else "No se rechaza H0 (no hay evidencia suficiente de diferencia significativa entre idiomas)."
         )
         st.markdown(
-            f"- **Hipótesis:** $H_0: \\\\mu_{{\\\\text{{Español}}}} = \\\\mu_{{\\\\text{{Inglés}}}}$ vs. $H_1: \\\\mu_{{\\\\text{{Español}}}} \\\\neq \\\\mu_{{\\\\text{{Inglés}}}}$ (en `reproducciones_miles` limpias).\\n"
-            f"- **Media Español:** `{g_esp.mean():.2f}` mil | **Media Inglés:** `{g_ing.mean():.2f}` mil\\n"
-            f"- **Estadístico $t$:** `{t_stat:.3f}` | **Valor $p$:** `{p_val_t:.4f}`\\n"
-            f"- **IC 95% de la diferencia:** `[{ci_low:.2f}, {ci_high:.2f}]` mil reproducciones.\\n"
+            f"- **Hipótesis:** $H_0: \\mu_{{\\text{{Español}}}} = \\mu_{{\\text{{Inglés}}}}$ vs. $H_1: \\mu_{{\\text{{Español}}}} \\neq \\mu_{{\\text{{Inglés}}}}$ (en `reproducciones_miles` limpias).\n"
+            f"- **Media Español:** `{g_esp.mean():.2f}` mil | **Media Inglés:** `{g_ing.mean():.2f}` mil\n"
+            f"- **Estadístico $t$:** `{t_stat:.3f}` | **Valor $p$:** `{p_val_t:.4f}`\n"
+            f"- **IC 95% de la diferencia:** `[{ci_low:.2f}, {ci_high:.2f}]` mil reproducciones.\n"
             f"- **Conclusión:** {conclusion_t}"
         )
     else:
@@ -238,9 +235,9 @@ with tabs[3]:
 
     with col_r2:
         st.markdown(
-            f"- **Ecuación:** $\\\\hat{{y}} = {intercept:.2f} + ({slope:.2f})x$\\n"
-            f"- **Correlación ($r$):** `{r_val:.3f}`\\n"
-            f"- **Coeficiente $R^2$:** `{r2:.3f}` ({r2*100:.1f}% de varianza explicada)\\n"
+            f"- **Ecuación:** $\\hat{{y}} = {intercept:.2f} + ({slope:.2f})x$\n"
+            f"- **Correlación ($r$):** `{r_val:.3f}`\n"
+            f"- **Coeficiente $R^2$:** `{r2:.3f}` ({r2*100:.1f}% de varianza explicada)\n"
             f"- **Valor $p$:** `{p_val_r:.4e}`"
         )
         st.warning(r"⚠️ **Supuestos y limitación:** Se verificó linealidad visual y dispersión de residuos; sin embargo, **correlación no implica causalidad** (factores externos como inversión en pauta o viralidad en redes pueden influir).")
@@ -310,22 +307,18 @@ with tabs[4]:
 with tabs[5]:
     st.header("6. Narrativa de Datos y Recomendación Ejecutiva")
     st.markdown(
-        f"### Historia de los Datos\\n"
-        f"1. **Asimetría del catálogo (U2):** El análisis exploratorio muestra que las reproducciones presentan una distribución sesgada hacia la derecha, con pocas canciones virales detectadas como atípicas mediante la regla de Tukey (\\\\text{{IQR}}).\\n"
-        f"2. **Estabilidad tras la limpieza (U3):** Al imputar valores faltantes con la mediana, acotar extremos mediante *capping* y estandarizar con $z$-score, se evitó que los valores atípicos distorsionaran los modelos sin perder ninguna pista del catálogo ($n = {len(df_clean)}$).\\n"
-        f"3. **Motores de reproducción (U4):** La regresión lineal confirma una asociación positiva y significativa entre la base de suscriptores del artista y las reproducciones obtenidas, complementada por la tasa de retención.\\n"
-        f"4. **Estrategia diferenciada por segmento (U5):** Con K-means ($k = {k_clusters}$), el catálogo se divide en perfiles accionables en lugar de aplicar una promoción uniforme.\\n\\n"
-        f"### Recomendación Accionable\\n"
+        f"### Historia de los Datos\n"
+        f"1. **Asimetría del catálogo (U2):** El análisis exploratorio muestra que las reproducciones presentan una distribución sesgada hacia la derecha, con pocas canciones virales detectadas como atípicas mediante la regla de Tukey (\\text{{IQR}}).\n"
+        f"2. **Estabilidad tras la limpieza (U3):** Al imputar valores faltantes con la mediana, acotar extremos mediante *capping* y estandarizar con $z$-score, se evitó que los valores atípicos distorsionaran los modelos sin perder ninguna pista del catálogo ($n = {len(df_clean)}$).\n"
+        f"3. **Motores de reproducción (U4):** La regresión lineal confirma una asociación positiva y significativa entre la base de suscriptores del artista y las reproducciones obtenidas, complementada por la tasa de retención.\n"
+        f"4. **Estrategia diferenciada por segmento (U5):** Con K-means ($k = {k_clusters}$), el catálogo se divide en perfiles accionables en lugar de aplicar una promoción uniforme.\n\n"
+        f"### Recomendación Accionable\n"
         f"> **Priorizar la inversión promocional en el segmento de *Comunidad Fiel / Potencial de Crecimiento*** (canciones con alta tasa de retención pero base moderada de suscriptores), ubicándolas en playlists editoriales de descubrimiento, mientras los **Éxitos Consolidados** se mantienen por inercia orgánica."
     )
 
     with st.expander("🔍 Explicación técnica del código y arquitectura del dashboard"):
         st.markdown(r"""
-        - **Carga y caché (`@st.cache_data`):** Optimiza la lectura de `datos_musica.csv` para que los filtros laterales respondan al instante.
-        - **Pipeline estadístico (`scipy.stats` y `scikit-learn`):** Ejecuta en tiempo real el cálculo de cuartiles de Tukey, limpieza (mediana + *capping* + `StandardScaler`), prueba $t$ de Welch, regresión OLS y clustering `KMeans` evaluado con `silhouette_score`.
-        - **Visualización interactiva (`plotly`):** Permite inspeccionar valores individuales por canción al pasar el cursor y ajustar parámetros desde la barra lateral.
+- **Carga y caché (`@st.cache_data`):** Optimiza la lectura de `datos_musica.csv` para que los filtros laterales respondan al instante.
+- **Pipeline estadístico (`scipy.stats` y `scikit-learn`):** Ejecuta en tiempo real el cálculo de cuartiles de Tukey, limpieza (mediana + *capping* + `StandardScaler`), prueba $t$ de Welch, regresión OLS y clustering `KMeans` evaluado con `silhouette_score`.
+- **Visualización interactiva (`plotly`):** Permite inspeccionar valores individuales por canción al pasar el cursor y ajustar parámetros desde la barra lateral.
         """)
-'''
-with open("streamlit_app.py", "w", encoding="utf-8") as f:
-    f.write(code.lstrip())
-print("streamlit_app.py escrito correctamente.")
